@@ -24,3 +24,5 @@ Kodex is a digital technology studio focused on building modern websites, digita
 - **Location:** Faisalabad, Punjab, Pakistan
 - **Website:** https://naveedworks.com/kodex/
 - **Email:** hello.kodexdigitalstudio@gmail.com
+- **Facebook:** https://www.facebook.com/kodexdigitalstudio
+- **LinkedIn:** https://www.linkedin.com/company/kodexdigitalstudio
